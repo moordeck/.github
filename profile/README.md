@@ -4,6 +4,15 @@
 
 **本地优先的隔离浏览器工作区与 AI Agent 运行时**
 
+[![Moordeck MCP connector](https://glama.ai/mcp/connectors/com.moordeck/moordeck/badges/score.svg)](https://glama.ai/mcp/connectors/com.moordeck/moordeck)
+[![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.jiangqizheng%2Fmoordeck-0A66C2?style=flat&logo=modelcontextprotocol&logoColor=white)](https://registry.modelcontextprotocol.io/v0/servers?search=moordeck)
+[![Context7](https://img.shields.io/badge/Context7-moordeck%2Fdocs-10B981?style=flat)](https://context7.com/moordeck/docs)
+[![skills.sh](https://img.shields.io/badge/skills.sh-moordeck-111827?style=flat)](https://skills.sh/moordeck/skills/moordeck)
+[![ClawHub](https://img.shields.io/badge/ClawHub-v0.2.17-6366F1?style=flat)](https://clawhub.ai/jiangqizheng/skills/moordeck)
+[![Peerlist](https://img.shields.io/badge/Peerlist-Moordeck-00AA45?style=flat)](https://peerlist.io/jqzcore/project/moordeck)
+[![Homebrew Cask](https://img.shields.io/badge/Homebrew-moordeck%2Ftap%2Fmoordeck-FBB040?style=flat&logo=homebrew&logoColor=white)](https://github.com/moordeck/homebrew-tap)
+[![Platforms](https://img.shields.io/badge/Platforms-macOS%20arm64%20%7C%20Linux%20x64-475569?style=flat)](https://moordeck.com/download)
+
 ---
 
 ## Platform Highlights / 核心能力
